@@ -1,0 +1,48 @@
+/* 全局背景图设置 - 完整显示，不遮挡 */
+body {
+  background-image: url('images/bg.jpg'); /* 背景图路径 */
+  background-size: cover; /* 铺满页面 */
+  background-repeat: no-repeat; 
+  background-attachment: fixed; /* 滚动时背景不动 */
+  background-position: center center;
+  min-height: 100vh; /* 背景铺满整个页面高度 */
+  margin: 0; 
+  padding: 0;
+}
+
+/* 内容区域 - 半透明白背景（能看到背景图）+ 层级置顶 */
+.page-content {
+  background-color: rgba(255, 255, 255, 0.85); /* 半透明白，保留背景 */
+  padding: 40px; 
+  border-radius: 12px; 
+  margin: 30px auto; 
+  max-width: 1000px; 
+  box-shadow: 0 0 20px rgba(0,0,0,0.1); 
+  position: relative; 
+  z-index: 10; /* 确保照片/文字不被遮挡 */
+}
+
+/* 标题文字 - 纯黑（最深）+ 加粗+微阴影 */
+h1, h2, h3 {
+  color: #000000; /* 纯黑色（最深），替代之前的深灰 */
+  font-weight: 700; /* 加粗，更醒目 */
+  text-shadow: 0 1px 2px rgba(255,255,255,0.9); /* 微阴影，对抗背景干扰 */
+  margin-bottom: 10px;
+}
+
+/* 正文/列表/说明文字 - 极深灰（接近纯黑） */
+p, li, figcaption {
+  color: #0a0a0a; /* 极深灰（比纯黑稍柔和，但几乎是黑的），替代之前的深灰 */
+  font-size: 20px; 
+  line-height: 1.5;
+  text-shadow: 0 1px 1px rgba(255,255,255,0.95); /* 更强的文字阴影，确保清晰 */
+}
+
+/* 个人照样式 - 高亮边框+阴影，突出显示 */
+img {
+  border: 4px solid #ffffff; /* 纯白边框，对比更强烈 */
+  box-shadow: 0 0 18px rgba(0,0,0,0.25); 
+  margin: 10px 0; 
+  position: relative;
+  z-index: 20;
+}

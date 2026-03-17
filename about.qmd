@@ -1,0 +1,18 @@
+---
+title: "关于我"
+format: html
+---
+
+## 基本信息
+- 姓名：肖周乐
+- 学号：2025303120176
+- 专业：农业工程与信息技术
+- 邮箱：997693781@qq.com
+
+## 我的个人照
+![个人照片](images/avatar.jpg){width=300px align=center}
+
+<figcaption style="text-align:center; font-size:12px; color:#666;">这是我的个人照片</figcaption>
+
+## 学习方向
+我目前的学习重点是土壤，熟悉Python/C语言/Git等工具，本次作业主要练习静态网站开发。

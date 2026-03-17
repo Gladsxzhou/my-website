@@ -1,0 +1,20 @@
+project:
+  type: website
+
+website:
+  title: "2025303120176-个人网站"  # 替换成你的学号+网站名
+  navbar:
+    left:
+      - href: index.qmd
+        text: 首页  # 导航栏显示的文字
+      - href: about.qmd
+        text: 关于我  # 第二个导航按钮
+
+format:
+  html:
+    theme: cosmo  # 可选主题（也可以用default、sandstone等）
+    css: styles.css
+    toc: true
+
+
+

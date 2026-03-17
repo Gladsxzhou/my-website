@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "我的个人主页",
+    "section": "",
+    "text": "👋 大家好，我是肖周乐，学号2025303120176，这是我用Quarto制作的个人网站作业。\n\n\n\n包含首页和关于页两个页面\n基于Quarto框架开发\n部署在GitHub Pages上"
+  },
+  {
+    "objectID": "index.html#欢迎来到我的个人网站",
+    "href": "index.html#欢迎来到我的个人网站",
+    "title": "我的个人主页",
+    "section": "",
+    "text": "👋 大家好，我是肖周乐，学号2025303120176，这是我用Quarto制作的个人网站作业。\n\n\n\n包含首页和关于页两个页面\n基于Quarto框架开发\n部署在GitHub Pages上"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "姓名：肖周乐\n学号：2025303120176\n专业：农业工程与信息技术\n邮箱：997693781@qq.com"
+  },
+  {
+    "objectID": "about.html#基本信息",
+    "href": "about.html#基本信息",
+    "title": "关于我",
+    "section": "",
+    "text": "姓名：肖周乐\n学号：2025303120176\n专业：农业工程与信息技术\n邮箱：997693781@qq.com"
+  },
+  {
+    "objectID": "about.html#学习方向",
+    "href": "about.html#学习方向",
+    "title": "关于我",
+    "section": "学习方向",
+    "text": "学习方向\n我目前的学习重点是土壤，熟悉Python/C语言/Git等工具，本次作业主要练习静态网站开发。"
+  },
+  {
+    "objectID": "about.html#我的个人照",
+    "href": "about.html#我的个人照",
+    "title": "关于我",
+    "section": "我的个人照",
+    "text": "我的个人照\n\n\n\n个人照片\n\n\n\n这是我的个人照片"
+  }
+]
